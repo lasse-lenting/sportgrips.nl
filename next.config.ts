@@ -11,7 +11,15 @@ const config: NextConfig = {
     remotePatterns: [{ protocol: 'https', hostname: 'media.s-bol.com', search: '' }],
   },
   async redirects() {
-    return [{ source: '/blog/', destination: '/kennis/', permanent: true }];
+    return [
+      { source: '/blog/', destination: '/kennis/', permanent: true },
+      { source: '/hockeygrips/chamois/', destination: '/hockeygrips/zeempje/', permanent: true },
+      {
+        source: '/vergelijken/chamois-vs-rubber-hockeygrip/',
+        destination: '/vergelijken/zeempje-vs-rubber-hockeygrip/',
+        permanent: true,
+      },
+    ];
   },
   async headers() {
     return [

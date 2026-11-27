@@ -2539,8 +2539,8 @@
   {
     "path": "/hockeygrips/",
     "title": "Hockeygrips vergelijken: materiaal, dikte en stickgevoel",
-    "description": "Let bij hockeygrips op materiaal, dikte en stickgevoel. Bekijk chamois en de grips van Brabo, Ribbon en Karakal.",
-    "summary": "Let bij hockeygrips op materiaal, dikte en stickgevoel. Bekijk chamois en de grips van Brabo, Ribbon en Karakal.",
+    "description": "Vergelijk hockeygrips van Brabo, Ribbon en Karakal. Bekijk wanneer je de basisgrip vervangt en wanneer je een zeempje om je hockeystick wikkelt.",
+    "summary": "Vergelijk hockeygrips van Brabo, Ribbon en Karakal. Bekijk wanneer je de basisgrip vervangt en wanneer je een zeempje om je hockeystick wikkelt.",
     "kind": "hub",
     "parent": null,
     "image": "/assets/sportgrips/photos/hockey-v1.webp",
@@ -2549,23 +2549,23 @@
       {
         "heading": "Zo vergelijk je hockeygrips voor jouw gebruik",
         "paragraphs": [
-          "Start bij wat je aan je stick wilt veranderen: de onderlaag, de buitenlaag of de complete dikte. Zo vergelijk je producten met dezelfde functie. Vanuit dit overzicht ga je naar chamois of naar de vergelijking met een rubberen oppervlak."
+          "Wat wil je veranderen aan je stick? Als de basisgrip versleten is, kun je die vervangen. Zit de basis nog goed, dan kun je met een zeempje het oppervlak en de dikte van je handvat aanpassen."
         ]
       },
       {
         "heading": "Vergelijk de typen en eigenschappen die voor jou tellen",
         "paragraphs": [
-          "Een rubberen of synthetische onderlaag en een chamois overgrip hoeven geen alternatieven met dezelfde functie te zijn. Ga na of je de bestaande laag vervangt of juist een buitenlaag toevoegt. Vergelijk daarna hoe het volledige handvat in je hand ligt."
+          "Een zeempje is een overgrip die je over de basisgrip wikkelt. Bij een rubberen grip kan het ook om de basisgrip zelf gaan. Let bij het vergelijken dus op welke lagen er straks om je stick zitten."
         ],
         "links": [
           {
-            "title": "Chamois hockeygrips",
-            "href": "/hockeygrips/chamois/",
+            "title": "Zeempjes voor je hockeystick",
+            "href": "/hockeygrips/zeempje/",
             "description": "Je kunt de buitenlaag en de gewenste opbouw vergelijken."
           },
           {
-            "title": "Chamois of rubber",
-            "href": "/vergelijken/chamois-vs-rubber-hockeygrip/",
+            "title": "Zeempje of rubberen grip",
+            "href": "/vergelijken/zeempje-vs-rubber-hockeygrip/",
             "description": "Neem de lagen en het materiaalgevoel mee in je afweging."
           }
         ]
@@ -2573,7 +2573,7 @@
       {
         "heading": "Vergelijk merken en modellen voor hockey",
         "paragraphs": [
-          "Brabo heeft onder andere een cushiongrip en een zeemgrip. Ribbon combineert een kurklaag met een sleeve. Karakal heeft met de XL PU een lange, zelfklevende vervangingsgrip. Je kiest eerst welke laag je wilt aanpassen."
+          "Brabo heeft onder andere een cushiongrip en een zeempje. Ribbon combineert een kurklaag met een sleeve. Karakal heeft met de XL PU een lange, zelfklevende vervangingsgrip. Je kiest eerst welke laag je wilt aanpassen."
         ],
         "links": [
           {
@@ -2614,14 +2614,14 @@
       }
     ],
     "related": [
-      "/hockeygrips/chamois/",
-      "/vergelijken/chamois-vs-rubber-hockeygrip/",
+      "/hockeygrips/zeempje/",
+      "/vergelijken/zeempje-vs-rubber-hockeygrip/",
       "/hockeygrips/vervangen/",
       "/kennis/grips-schoonmaken/"
     ],
     "sources": [
       {
-        "name": "Grays — Chamois Flou Overgrip",
+        "name": "Grays — zeempje voor hockey",
         "url": "https://www.grayshockey.co.za/chamois-flou-overgrip"
       }
     ],
@@ -2629,7 +2629,7 @@
       "headings": ["Je vergelijking", "Belangrijkste afweging", "Ga verder met"],
       "rows": [
         ["Nieuwe onderlaag", "Basisgevoel en ondersteuning", "Laagfunctie controleren"],
-        ["Chamois buitenlaag", "Materiaal en omvang toevoegen", "Bestaande onderlaag meenemen"],
+        ["Zeempje als buitenlaag", "Materiaal en omvang toevoegen", "Bestaande onderlaag meenemen"],
         ["Onderhoud of vervanging", "Vuil en slijtage onderscheiden", "Instructie per materiaal"]
       ]
     },
@@ -2640,44 +2640,44 @@
       "items": [
         {
           "question": "Welk type hockeygrip past bij mijn speelstijl en weersomstandigheden?",
-          "answer": "Een basisgrip van polyurethaan (PU) is breed inzetbaar. Hij dempt bij het slaan en flatsen en voelt bij droog weer erg stroef. Chamois-grips zijn ideaal voor spelers die veel op natte velden of in de regen spelen, omdat ze bij vocht juist stroever worden."
+          "answer": "Een basisgrip van polyurethaan (PU) dempt bij het slaan en flatsen en voelt bij droog weer stroef aan. Speel je vaak op een nat veld? Een zeempje neemt vocht op en kan dan meer houvast geven."
         },
         {
           "question": "Hoe dik moet een hockeygrip zijn?",
-          "answer": "De schacht van een hockeystick heeft een vaste dikte. Hoe de stick uiteindelijk voelt, hangt ook van de grip af. Een enkele basisgrip van 1,5 tot 2,0 mm geeft het meest directe balgevoel bij dribbelen en pushen. Veel spelers wikkelen echter een chamois-overgrip over de basisgrip heen voor extra schokdemping bij harde slagen en meer vulling in grotere handen."
+          "answer": "De schacht van je stick heeft een vaste dikte. Met alleen een basisgrip van 1,5 tot 2,0 mm houd je bij het dribbelen en pushen direct contact met de stick. Wil je wat meer vulling in je hand, dan kun je een zeempje over de basisgrip wikkelen."
         },
         {
           "question": "Kan ik een hockeygrip dikker maken om trillingen in mijn handen te verminderen?",
-          "answer": "Ja. Vooral op een stijve carbonstick kan extra materiaal meer impact opvangen bij harde passes en slagen. Denk aan een basisgrip van 2,0 mm met foam of een basisgrip met een chamois-overgrip."
+          "answer": "Ja. Vooral op een stijve carbonstick kan extra materiaal meer impact opvangen bij harde passes en slagen. Denk aan een basisgrip van 2,0 mm met foam of een basisgrip met een zeempje eromheen."
         }
       ]
     }
   },
   {
-    "path": "/hockeygrips/chamois/",
-    "title": "Chamois hockeygrips vergelijken: buitenlaag en gevoel",
-    "description": "Wat voegt een chamois hockeygrip toe als buitenlaag en welke dikte houd je over? Vergelijk de opbouw voor je eigen gebruik. Beoordeel of je de buitenlaag of de volledige gripopbouw wilt veranderen.",
-    "summary": "Wat voegt een chamois hockeygrip toe als buitenlaag en welke dikte houd je over? Vergelijk de opbouw voor je eigen gebruik. Beoordeel of je de buitenlaag of de volledige gripopbouw wilt veranderen.",
+    "path": "/hockeygrips/zeempje/",
+    "title": "Zeempje voor je hockeystick: welke overgrip past bij jou?",
+    "description": "Een zeempje wikkel je over de basisgrip van je hockeystick. Vergelijk materialen, lees wat een zeempje doet op een nat veld en bepaal hoe dik je handvat wordt.",
+    "summary": "Een zeempje wikkel je over de basisgrip van je hockeystick. Vergelijk materialen, lees wat een zeempje doet op een nat veld en bepaal hoe dik je handvat wordt.",
     "kind": "category",
     "parent": "/hockeygrips/",
     "image": "/assets/sportgrips/photos/hockey-v1.webp",
     "tags": ["Sportgrips", "Gripkeuze"],
     "sections": [
       {
-        "heading": "Zo vergelijk je chamois hockeygrips op laagfunctie en gevoel",
+        "heading": "Wat doet een zeempje op je hockeystick?",
         "paragraphs": [
-          "Start bij de functie van het product: een chamois overgrip is een buitenlaag, geen automatische vervanger van elke basisgrip. Bekijk eerst welke laag op je stick zit en wat je wilt veranderen. Je kunt daarna materiaal en de complete handvatdikte vergelijken."
+          "Met een zeempje verander je de laag die je vasthoudt. Controleer eerst of de basisgrip goed vastzit. Die blijft onder het zeempje zitten en bepaalt dus mee hoe dik je handvat wordt."
         ]
       },
       {
-        "heading": "Chamois of een rubberen oppervlak: welke vergelijking is eerlijk?",
+        "heading": "Wanneer kies je een zeempje of een rubberen grip?",
         "paragraphs": [
-          "Je zet buitenlagen met dezelfde functie tegenover elkaar. Als je een chamois overgrip boven op een bestaande grip wikkelt, vergelijk je een combinatie met je huidige opbouw. Dat is wat anders dan twee losse basisgrips vergelijken."
+          "Wil je een andere buitenlaag, dan kun je een zeempje over je huidige grip wikkelen. Vervang je de basis door een rubberen grip, dan verandert ook de laag eronder. Vergelijk hoe het handvat met elke opbouw in je hand ligt."
         ],
         "links": [
           {
-            "title": "Chamois versus rubber vergelijken",
-            "href": "/vergelijken/chamois-vs-rubber-hockeygrip/",
+            "title": "Vergelijk een zeempje met een rubberen grip",
+            "href": "/vergelijken/zeempje-vs-rubber-hockeygrip/",
             "description": "Je vergelijkt de complete stickopbouw."
           }
         ]
@@ -2689,9 +2689,9 @@
         ]
       },
       {
-        "heading": "Wat controleer je voor natte omstandigheden en onderhoud?",
+        "heading": "Moet je een zeempje natmaken voor je gaat spelen?",
         "paragraphs": [
-          "Volg de gebruiks- en onderhoudsinstructies van de gekozen uitvoering. Neem niet aan dat elke chamois grip van tevoren nat moet worden gemaakt. Bekijk ook hoe de laag wordt bevestigd en wanneer slijtage reden is om hem te vervangen."
+          "Kijk op de verpakking of je het zeempje voor gebruik moet bevochtigen. Volg ook de aanwijzingen voor het vastzetten en drogen. Vervang het zeempje als het tijdens het spelen verschuift of versleten aanvoelt."
         ],
         "links": [
           {
@@ -2702,48 +2702,48 @@
         ]
       },
       {
-        "heading": "Welke chamois grip past op jouw shortlist?",
+        "heading": "Welk zeempje past om je stick?",
         "paragraphs": [
-          "De Brabo Zeem Grip is een concreet voorbeeld van een chamois buitenlaag. Je kunt de uitvoering met de gewenste lengte en laagopbouw van je stick vergelijken. De Grays Chamois Flou is een ander voorbeeld uit de fabrikantgegevens."
+          "De Brabo Zeem Grip is een voorbeeld van een zeempje. Ook Grays maakt een overgrip van dit type. Meet hoeveel van het handvat je wilt bedekken en vergelijk dat met de lengte van het zeempje. Houd bij het wikkelen rekening met overlap."
         ]
       }
     ],
     "related": [
       "/hockeygrips/",
-      "/vergelijken/chamois-vs-rubber-hockeygrip/",
+      "/vergelijken/zeempje-vs-rubber-hockeygrip/",
       "/hockeygrips/vervangen/"
     ],
     "sources": [
       {
-        "name": "Grays — Chamois Flou Overgrip",
+        "name": "Grays — zeempje voor hockey",
         "url": "https://www.grayshockey.co.za/chamois-flou-overgrip"
       }
     ],
     "table": {
       "headings": ["Vergelijkpunt", "Waar let je op?"],
       "rows": [
-        ["Laagfunctie", "Buitenlaag of vervangende basisgrip"],
-        ["Omvang", "Bestaande grip plus chamois en overlap"],
+        ["Laagfunctie", "Buitenlaag over de bestaande basisgrip"],
+        ["Omvang", "Dikte van de basisgrip, het zeempje en de overlap"],
         ["Lengte", "Te bedekken deel van het handvat"],
         ["Gebruik", "Instructies van de specifieke uitvoering"]
       ]
     },
-    "menuLabel": "Chamois",
+    "menuLabel": "Zeempje",
     "products": ["brabo-chamois"],
     "faqs": {
-      "heading": "Veelgestelde vragen over chamois hockeygrips",
+      "heading": "Veelgestelde vragen over zeempjes voor hockey",
       "items": [
         {
-          "question": "Wat is een chamois grip en waarom wordt hij stroever als hij nat wordt?",
-          "answer": "Chamois kan uit natuurlijk zeemleer of uit synthetisch microvezel-zeem bestaan. In tegenstelling tot glad rubber of PU, dat bij regen een waterlaagje vormt en glad wordt, absorbeert chamois vocht in de vezels waardoor de wrijving met je handschoen of hand juist toeneemt."
+          "question": "Waarom geeft een zeempje op een nat hockeyveld meer grip?",
+          "answer": "Een zeempje van zeemleer of synthetische microvezel neemt vocht op. Daardoor kan het ook bij regen stroef aanvoelen in je hand of onder je hockeyhandschoen."
         },
         {
-          "question": "Wikkel ik een chamois grip over mijn bestaande grip heen of vervang ik die?",
-          "answer": "Een chamoislaag dempt op zichzelf weinig. Hij heeft vrijwel nooit een eigen plaklaag. Daarom wikkel je hem in de regel als overgrip over de bestaande PU-basisgrip heen (met een stukje afplaktape aan de bovenkant)."
+          "question": "Wikkel ik het zeempje over mijn bestaande grip?",
+          "answer": "Ja, een zeempje gaat meestal over de basisgrip. Het zeempje zelf dempt weinig. Controleer eerst of de basisgrip nog stevig zit en zet het uiteinde van het zeempje vast volgens de instructies op de verpakking."
         },
         {
-          "question": "Wat is het verschil tussen natuurlijk zeemleer en synthetische chamois?",
-          "answer": "Natuurlijk zeem voelt heel zacht en herkenbaar aan. Droogt het op, dan kan het hard en stug worden tot het opnieuw vochtig is. Synthetische chamois behoudt zijn zachtheid beter na het drogen en slijt vaak iets gelijkmatiger."
+          "question": "Wat is het verschil tussen een leren en een synthetisch zeempje?",
+          "answer": "Een zeempje van natuurlijk zeemleer voelt zacht aan als het vochtig is en kan bij het drogen stug worden. Een synthetisch zeempje blijft na het drogen vaak zachter."
         }
       ]
     }
@@ -2761,7 +2761,7 @@
       {
         "heading": "Voor je begint",
         "paragraphs": [
-          "Je bepaalt bij een hockeystick hoeveel van het handvat bedekt moet worden. Ga na of de nieuwe grip een basislaag of overgrip is. Chamois wikkelen hoort bij deze montagekeuze."
+          "Bepaal hoeveel van het handvat je wilt bedekken en bekijk welke laag aan vervanging toe is. Vervang je alleen het zeempje, dan kun je een goed vastzittende basisgrip laten zitten."
         ]
       },
       {
@@ -2786,7 +2786,7 @@
     "related": ["/hockeygrips/", "/kennis/grips-schoonmaken/"],
     "sources": [
       {
-        "name": "Grays — chamois overgrip",
+        "name": "Grays — zeempje voor hockey",
         "url": "https://www.grayshockey.co.za/chamois-flou-overgrip"
       }
     ],
@@ -2804,9 +2804,9 @@
     "tags": ["Sportgrips", "Merkvergelijking"],
     "sections": [
       {
-        "heading": "Cushion en zeem naast elkaar",
+        "heading": "Wanneer kies je een basisgrip en wanneer een zeempje?",
         "paragraphs": [
-          "Neem eerst de bestaande grip mee in je afweging. Als die loslaat of versleten is, begin je bij de basis. Als de basis goed zit en je een zeemoppervlak wilt, vergelijk je de Brabo Zeem Grip als buitenlaag."
+          "Als je grip loslaat of versleten is, begin je bij de basis. Zit die nog goed en wil je een zeempje over de grip wikkelen, bekijk dan de Brabo Zeem Grip."
         ]
       },
       {
@@ -2818,13 +2818,13 @@
       {
         "heading": "Wanneer kijk je naar de Zeem Grip?",
         "paragraphs": [
-          "Brabo beschrijft de zeem als vochtopnemend. Dat maakt het materiaal relevant als je bij regen of vochtige handen een andere buitenlaag zoekt. Bekijk de bevestiging en volg de instructies voor de gekozen uitvoering."
+          "Brabo beschrijft het zeempje als vochtopnemend. Dat maakt het materiaal relevant als je bij regen of vochtige handen een andere buitenlaag zoekt. Bekijk de bevestiging en volg de instructies voor de gekozen uitvoering."
         ],
         "links": [
           {
-            "title": "Chamois hockeygrips",
-            "href": "/hockeygrips/chamois/",
-            "description": "Lees waar je op kunt letten als je een zeemlaag overweegt."
+            "title": "Zeempjes voor je hockeystick",
+            "href": "/hockeygrips/zeempje/",
+            "description": "Bekijk welk zeempje bij je hockeystick past."
           }
         ]
       },
@@ -2837,11 +2837,11 @@
       {
         "heading": "Welke Brabo uitvoering zoek je?",
         "paragraphs": [
-          "Zoek op Cushion Grip als je de basis vernieuwt, of op Zeem Grip als je zeem wilt toevoegen. Brabo groepeert ook tape bij de gripjes. Kijk daarom naar het producttype en de verpakking voor je kiest."
+          "Zoek op Cushion Grip als je de basis vernieuwt, of op Zeem Grip als je een zeempje zoekt. Brabo groepeert ook tape bij de gripjes. Kijk daarom naar het producttype en de verpakking voor je kiest."
         ]
       }
     ],
-    "related": ["/hockeygrips/", "/hockeygrips/chamois/", "/hockeygrips/vervangen/"],
+    "related": ["/hockeygrips/", "/hockeygrips/zeempje/", "/hockeygrips/vervangen/"],
     "sources": [
       {
         "name": "Brabo Hockey — collectie gripjes",
@@ -2891,14 +2891,14 @@
         ]
       },
       {
-        "heading": "Hoe verschilt Ribbon van een chamois wikkelgrip?",
+        "heading": "Hoe verschilt een Ribbon Sleeve van een zeempje?",
         "paragraphs": [
-          "Een zeemgrip wikkel je om het handvat. Bij Ribbon wikkel je de basis en schuif je de sleeve eroverheen. Vergelijk de complete opbouw op je stick, vooral als je het handvat slank wilt houden."
+          "Een zeempje wikkel je over de basisgrip. Bij Ribbon wikkel je de basis en schuif je de sleeve eroverheen. Vergelijk de complete opbouw op je stick, vooral als je het handvat slank wilt houden."
         ],
         "links": [
           {
-            "title": "Chamois of rubber",
-            "href": "/vergelijken/chamois-vs-rubber-hockeygrip/",
+            "title": "Zeempje of rubberen grip",
+            "href": "/vergelijken/zeempje-vs-rubber-hockeygrip/",
             "description": "Je vergelijkt de buitenlagen op materiaalgevoel."
           }
         ]
@@ -2910,7 +2910,7 @@
         ]
       }
     ],
-    "related": ["/hockeygrips/", "/hockeygrips/vervangen/", "/hockeygrips/chamois/"],
+    "related": ["/hockeygrips/", "/hockeygrips/vervangen/", "/hockeygrips/zeempje/"],
     "sources": [
       {
         "name": "Ribbon — Cork Grip",
@@ -2955,13 +2955,13 @@
       {
         "heading": "Hoe voelt de PU buitenkant?",
         "paragraphs": [
-          "Karakal omschrijft de XL PU als kleverig, met een dempende onderlaag. Je kunt dat gevoel met je huidige stick vergelijken. Wil je vooral een zeemoppervlak over een passende basis, bekijk dan ook een chamois overgrip."
+          "Karakal omschrijft de XL PU als kleverig, met een dempende onderlaag. Wil je de basisgrip op je stick houden en alleen de buitenkant aanpassen, bekijk dan ook een zeempje."
         ],
         "links": [
           {
-            "title": "Chamois hockeygrips",
-            "href": "/hockeygrips/chamois/",
-            "description": "Neem zeem mee als optie voor alleen de buitenlaag."
+            "title": "Zeempjes voor je hockeystick",
+            "href": "/hockeygrips/zeempje/",
+            "description": "Lees hoe je een zeempje over de basisgrip wikkelt."
           }
         ]
       },
@@ -3220,19 +3220,19 @@
     "products": ["wilson-pro", "tourna-original"]
   },
   {
-    "path": "/vergelijken/chamois-vs-rubber-hockeygrip/",
-    "title": "Chamois of rubber hockeygrip: vergelijk de complete opbouw",
-    "description": "Let bij chamois en rubber bij hockey op laagfunctie, contactgevoel en totale dikte. Je bepaalt welke opbouw je op je stick wilt proberen.",
-    "summary": "Let bij chamois en rubber bij hockey op laagfunctie, contactgevoel en totale dikte. Je bepaalt welke opbouw je op je stick wilt proberen.",
+    "path": "/vergelijken/zeempje-vs-rubber-hockeygrip/",
+    "title": "Zeempje of rubberen grip voor je hockeystick?",
+    "description": "Wikkel je een zeempje over je basisgrip of kies je een rubberen hockeygrip? Vergelijk hoe het handvat aanvoelt, hoe dik het wordt en hoe je de grip bevestigt.",
+    "summary": "Wikkel je een zeempje over je basisgrip of kies je een rubberen hockeygrip? Vergelijk hoe het handvat aanvoelt, hoe dik het wordt en hoe je de grip bevestigt.",
     "kind": "comparison",
     "parent": "/vergelijken/",
     "image": "/assets/sportgrips/photos/hockey-v1.webp",
     "tags": ["Sportgrips", "Vergelijking"],
     "sections": [
       {
-        "heading": "Chamois of rubber: vergelijk eerst dezelfde laagfunctie",
+        "heading": "Welke laag van je hockeygrip wil je veranderen?",
         "paragraphs": [
-          "Chamois gaat als overgrip om de stick. Rubber kan juist als basis dienen. Bepaal of je een bestaande laag wilt vervangen of een extra buitenlaag wilt toevoegen. Pas dan kun je de opbouw eerlijk vergelijken."
+          "Een zeempje wikkel je over de basisgrip van je stick. Bij een rubberen grip hangt het van de uitvoering af of je de basis of de buitenlaag vervangt. Kijk daarom eerst welke grip er al op je stick zit."
         ]
       },
       {
@@ -3250,18 +3250,18 @@
       {
         "heading": "Wat vergelijk je bij montage en onderhoud?",
         "paragraphs": [
-          "Volg de instructie voor de exacte uitvoering, inclusief voorbereiding, bevestiging en onderhoud. Niet elke chamois grip vraagt dezelfde behandeling. Een versleten onderlaag herstel je niet automatisch door er een nieuwe buitenlaag over te wikkelen."
+          "Kijk bij een zeempje op de verpakking of je het voor gebruik moet bevochtigen en hoe je het vastzet. Controleer bij beide griptypen de staat van de onderlaag. Als die loszit, kan de buitenlaag tijdens het spelen verschuiven."
         ]
       },
       {
         "heading": "Welke gripopbouw wil je als volgende beoordelen?",
         "paragraphs": [
-          "Behoud een passende onderlaag als je vooral het oppervlak wilt aanpassen. Gebruik de Brabo Zeem Grip hieronder als concreet voorbeeld van een chamois buitenlaag. Bekijk de maten voor je een aanvullende laag toevoegt."
+          "Zit de basis goed en wil je vooral een ander oppervlak? Dan kun je er een zeempje omheen wikkelen, zoals de Brabo Zeem Grip hieronder. Controleer de lengte voordat je begint."
         ],
         "links": [
           {
-            "title": "Chamois hockeygrips vergelijken",
-            "href": "/hockeygrips/chamois/",
+            "title": "Zeempjes voor hockey vergelijken",
+            "href": "/hockeygrips/zeempje/",
             "description": "Lees verder over het oppervlak dat je in de hand voelt."
           },
           {
@@ -3275,17 +3275,17 @@
     "related": [
       "/vergelijken/",
       "/hockeygrips/",
-      "/hockeygrips/chamois/",
+      "/hockeygrips/zeempje/",
       "/hockeygrips/vervangen/"
     ],
     "sources": [
       {
-        "name": "Grays — Chamois Flou Overgrip",
+        "name": "Grays — zeempje voor hockey",
         "url": "https://www.grayshockey.co.za/chamois-flou-overgrip"
       }
     ],
     "table": {
-      "headings": ["Vergelijkpunt", "Chamois overgrip", "Rubberen grip"],
+      "headings": ["Vergelijkpunt", "Zeempje", "Rubberen grip"],
       "rows": [
         [
           "Functie",
@@ -3296,7 +3296,7 @@
         ["Montage en onderhoud", "Specifieke instructie volgen", "Specifieke instructie volgen"]
       ]
     },
-    "menuLabel": "Chamois vs rubber",
+    "menuLabel": "Zeempje of rubber",
     "products": ["brabo-chamois"]
   },
   {

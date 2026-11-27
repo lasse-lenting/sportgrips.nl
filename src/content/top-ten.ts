@@ -42,7 +42,7 @@ export const gripRanking = [
   {
     id: 'brabo-chamois',
     reason:
-      'Een zeemachtige buitenlaag voor een hockeystick. De onderliggende grip en de overlap bepalen samen hoe dik de stick uiteindelijk in je hand ligt.',
+      'Dit zeempje wikkel je over de basisgrip van je hockeystick. De onderliggende grip en de overlap bepalen samen hoe dik de stick uiteindelijk in je hand ligt.',
   },
   {
     id: 'zenergy-pistol',

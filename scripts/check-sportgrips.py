@@ -26,6 +26,10 @@ class Page(HTMLParser):
   if self.in_title:self.title+=data
   if not self.in_script:self.text.append(data)
 response_headers = {}
+class NoRedirect(urllib.request.HTTPRedirectHandler):
+ def redirect_request(self,req,fp,code,msg,headers,newurl):
+  return None
+
 def fetch(url):
  try:
   with urllib.request.urlopen(url,timeout=30) as r:
@@ -40,7 +44,21 @@ def check(base,production,indexable):
  workbook=json.loads(Path('docs/seo/source/workbook.json').read_text())
  expected={value for row in workbook['Menustructuur + URL'] for cell,value in row.items() if cell.startswith('C') and value.startswith('/')}
  expected.difference_update(['/blog/', '/blog/tenniselleboog-en-grip/'])
+ renamed_paths={
+  '/hockeygrips/chamois/': '/hockeygrips/zeempje/',
+  '/vergelijken/chamois-vs-rubber-hockeygrip/': '/vergelijken/zeempje-vs-rubber-hockeygrip/',
+ }
+ expected={renamed_paths.get(path,path) for path in expected}
  require(expected.issubset(set(paths)),f'Workbook URLs missing: {sorted(expected-set(paths))}')
+ opener=urllib.request.build_opener(NoRedirect())
+ for old,new in renamed_paths.items():
+  try:
+   with opener.open(base+old,timeout=30) as response:
+    require(False,f'{old}: expected permanent redirect, got {response.status}')
+  except urllib.error.HTTPError as error:
+   with error:
+    require(error.code==308 and urljoin(base+old,error.headers.get('Location',''))==base+new,
+            f'{old}: expected 308 to {new}, got {error.code} to {error.headers.get("Location")}')
  for path in paths:
   status,html=fetch(base+path);require(status==200,f'{path}: HTTP {status}')
   p=Page();p.feed(html);pages[path]=p
